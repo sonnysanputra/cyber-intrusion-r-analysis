@@ -1,0 +1,59 @@
+# ---------------------------------------------------------------------
+# R / RStudio
+# ---------------------------------------------------------------------
+.Rproj.user/
+.Rhistory
+.Rapp.history
+.RData
+.Ruserdata
+*.Rproj
+*.Rcheck/
+
+# Session and environment data
+.Renviron
+.Rprofile
+
+# Output files from R CMD build / check
+*.tar.gz
+
+# knitr / rmarkdown / quarto caches
+*_cache/
+*-cache/
+*_files/
+/cache/
+
+# ---------------------------------------------------------------------
+# Data files - the UNSW-NB15 CSV is too large and is not redistributed
+# from this repository. See data/README.md for how to obtain it.
+# ---------------------------------------------------------------------
+data/*.csv
+data/*.tsv
+data/*.parquet
+data/*.feather
+data/*.rds
+data/*.zip
+!data/README.md
+!data/.gitkeep
+
+# ---------------------------------------------------------------------
+# Generated artefacts (plots, models, intermediate exports)
+# ---------------------------------------------------------------------
+outputs/
+plots/
+results/
+*.png
+*.pdf
+*.svg
+*.html
+
+# ---------------------------------------------------------------------
+# OS / editor cruft
+# ---------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
